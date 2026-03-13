@@ -1,0 +1,232 @@
+[
+  {
+    "_index": "datasets-hackathon-gov-schemes",
+    "_id": "HDB_GRANTS_COUPLES_FAMILIES",
+    "_source": {
+      "scheme_id": "HDB_GRANTS_COUPLES_FAMILIES",
+      "title": "HDB Flat Eligibility & CPF Housing Grants (Couples and Families)",
+      "ministry": "HDB",
+      "scheme_type": "housing_grant",
+      "life_stage": [
+        "family",
+        "working_adult"
+      ],
+      "urgency": "planned",
+      "eligibility": {
+        "citizenship": [
+          "SC",
+          "PR"
+        ],
+        "citizenship_note": "At least one applicant must be a Singapore Citizen. PRs may apply but grant amounts are lower or restricted. Fiancé/fiancée pairs must marry within 3 months of key collection.",
+        "housing_type": [
+          "HDB_new_BTO",
+          "HDB_resale"
+        ],
+        "income_ceiling_household": 14000,
+        "income_ceiling_household_note": "Household income ceiling of $14,000/month for most grants. Extended families buying together may have ceiling of $21,000/month. Income ceiling for HDB housing loan is $14,000.",
+        "income_per_capita_ceiling": "NA",
+        "income_soft_threshold": false,
+        "employment_status": [
+          "employed",
+          "self_employed",
+          "unemployed"
+        ],
+        "age_minimum": 21,
+        "age_note": "At least one applicant must be aged 21 or above.",
+        "marital_status": [
+          "married",
+          "engaged",
+          "widowed",
+          "divorced",
+          "orphaned_siblings"
+        ],
+        "first_timer_note": "First-timer applicants receive higher grant amounts (Enhanced CPF Housing Grant and CPF Housing Grant). Second-timer applicants receive reduced grants or are ineligible for some grants.",
+        "ownership_restriction": "Must not currently own or have disposed of any private residential property in the 30 months before application."
+      },
+      "grants_available": [
+        {
+          "grant_name": "CPF Housing Grant (Families)",
+          "max_amount_sgd": 80000,
+          "notes": "Up to $80,000 for first-timer families buying a resale flat. Married couples with at least one SC get up to $80,000; SC/PR couples get up to $40,000."
+        },
+        {
+          "grant_name": "Enhanced CPF Housing Grant (EHG)",
+          "max_amount_sgd": 120000,
+          "notes": "Up to $120,000 for first-timer families. Based on average gross monthly household income. Only for those who have been working continuously for 12 months before application. Applicable for both BTO and resale."
+        },
+        {
+          "grant_name": "Proximity Housing Grant (PHG)",
+          "max_amount_sgd": 30000,
+          "notes": "Up to $30,000 for families buying a resale flat to live with or near (within 4km) parents or children. $20,000 if living near (not with) parents/children."
+        },
+        {
+          "grant_name": "Step-Up CPF Housing Grant",
+          "max_amount_sgd": 15000,
+          "notes": "$15,000 for second-timer families living in 2-room rental flats who are buying a 2-room or 3-room BTO flat in a non-mature estate."
+        }
+      ],
+      "assistance_type": [
+        "grant",
+        "loan"
+      ],
+      "duration": "one_off",
+      "application_channel": [
+        "HDB_Flat_Portal",
+        "HFE_letter_online"
+      ],
+      "content": "HDB Flat Eligibility & CPF Housing Grants (Couples and Families) - HDB.gov.sg\n\nUnderstand the eligibility conditions, types of flats, CPF housing grants and HDB housing loan that you may apply for based on your household type.\n\nApply for an HDB Flat Eligibility (HFE) letter via the HDB Flat Portal for a holistic understanding of your housing and financing options before you embark on your home buying journey.\n\nHousehold Types Covered:\n- Fiancé and fiancée (must marry within 3 months of key collection)\n- Married couples\n- Married couples with children\n- Parents and children\n- Orphaned siblings\n\nKey Eligibility Conditions:\n- At least one applicant must be a Singapore Citizen aged 21 and above.\n- Household income ceiling: $14,000/month (up to $21,000 for extended families).\n- Must not own or have recently disposed of private residential property.\n- First-timer applicants receive the highest grant amounts.\n\nCPF Housing Grants Available:\n\n1. Enhanced CPF Housing Grant (EHG): Up to $120,000 for first-timer families. Applicant(s) must have worked continuously for 12 months before application. Amount depends on average gross monthly household income.\n\n2. CPF Housing Grant (Families) — Resale: Up to $80,000 for first-timer SC-SC couples buying a resale flat. SC-PR couples receive up to $40,000.\n\n3. Proximity Housing Grant (PHG): Up to $30,000 if buying to live with parents/children; $20,000 if buying to live within 4km.\n\n4. Step-Up CPF Housing Grant: $15,000 for eligible second-timer families living in 2-room HDB rental flats, buying a subsidised 2-room or 3-room BTO flat in a non-mature estate.\n\nHDB Housing Loan:\n- Loan ceiling: 80% of flat purchase price or value, whichever is lower (for BTO) and 75% (for resale).\n- Monthly household income ceiling: $14,000.\n- Concessionary interest rate: Pegged at 0.1% above CPF Ordinary Account interest rate.\n\nHow to apply:\n- Apply for HDB Flat Eligibility (HFE) letter online via HDB Flat Portal using Singpass before flat application.\n- The HFE letter confirms eligibility for grants and loan.\n- No separate grant application needed — assessed during flat purchase process.",
+      "source_url": "https://www.hdb.gov.sg/residential/buying-a-flat/understanding-your-eligibility-and-housing-loan-options/flat-and-grant-eligibility/couples-and-families",
+      "who_is_this_for": "Singapore Citizens and Permanent Residents who are married, engaged, widowed, divorced, or part of a family unit (including parents and children or orphaned siblings) and wish to buy a new BTO flat or resale HDB flat. At least one applicant must be a Singapore Citizen aged 21 and above. Household income must not exceed $14,000/month (or $21,000 for extended families). Must not currently own or have recently sold private residential property.",
+      "how_to_apply": "Apply for an HDB Flat Eligibility (HFE) letter online at the HDB Flat Portal (flatportal.hdb.gov.sg) using Singpass. The HFE letter will inform you of your flat type eligibility, CPF housing grant amount, and HDB loan eligibility. You must have a valid HFE letter before submitting a flat application. No separate grant application is required — grants are assessed and applied during the flat purchase process."
+    }
+  },
+
+  {
+    "_index": "datasets-hackathon-gov-schemes",
+    "_id": "HDB_GRANTS_SINGLES",
+    "_source": {
+      "scheme_id": "HDB_GRANTS_SINGLES",
+      "title": "HDB Flat Eligibility & CPF Housing Grants (Singles)",
+      "ministry": "HDB",
+      "scheme_type": "housing_grant",
+      "life_stage": [
+        "working_adult",
+        "single"
+      ],
+      "urgency": "planned",
+      "eligibility": {
+        "citizenship": [
+          "SC"
+        ],
+        "citizenship_note": "Applicant must be a Singapore Citizen. PRs are not eligible to buy HDB flats as singles.",
+        "housing_type": [
+          "HDB_new_BTO",
+          "HDB_resale"
+        ],
+        "income_ceiling_household": 7000,
+        "income_ceiling_household_note": "Monthly income ceiling is $7,000 for singles buying a 2-room Flexi BTO flat or resale flat. Singles buying a resale flat with CPF Housing Grant (Singles) must earn $7,000/month or less.",
+        "income_per_capita_ceiling": "NA",
+        "income_soft_threshold": false,
+        "employment_status": [
+          "employed",
+          "self_employed",
+          "unemployed"
+        ],
+        "age_minimum": 35,
+        "age_note": "Must be aged 35 and above. Widowed or divorced applicants may be eligible at a younger age.",
+        "marital_status": [
+          "single",
+          "widowed",
+          "divorced"
+        ],
+        "flat_type_restriction": "Singles buying a new BTO flat are restricted to 2-room Flexi flats in non-mature estates. Singles may buy any flat type on the resale market.",
+        "ownership_restriction": "Must not currently own or have disposed of any private residential property in the 30 months before application."
+      },
+      "grants_available": [
+        {
+          "grant_name": "Enhanced CPF Housing Grant (EHG — Singles)",
+          "max_amount_sgd": 60000,
+          "notes": "Up to $60,000 for eligible first-timer singles. Must have worked continuously for 12 months before application. Amount depends on average gross monthly income."
+        },
+        {
+          "grant_name": "CPF Housing Grant (Singles)",
+          "max_amount_sgd": 40000,
+          "notes": "Up to $40,000 for first-timer singles buying a resale flat. Available for SC singles aged 35 and above (or widowed/divorced singles)."
+        },
+        {
+          "grant_name": "Proximity Housing Grant (PHG — Singles)",
+          "max_amount_sgd": 15000,
+          "notes": "Up to $15,000 for singles buying a resale flat to live with or near (within 4km) parents. $10,000 if buying near parents (not with)."
+        }
+      ],
+      "assistance_type": [
+        "grant",
+        "loan"
+      ],
+      "duration": "one_off",
+      "application_channel": [
+        "HDB_Flat_Portal",
+        "HFE_letter_online"
+      ],
+      "content": "HDB Flat Eligibility & CPF Housing Grants (Singles) - HDB.gov.sg\n\nUnderstand the eligibility conditions, types of flats, CPF housing grants and HDB housing loan that you may apply for if you are a Singapore Citizen who is unmarried, widowed or divorced, aged 35 and above, and buying a flat on your own.\n\nKey Eligibility Conditions:\n- Must be a Singapore Citizen aged 35 and above (widowed or divorced applicants may apply earlier).\n- Monthly income ceiling: $7,000 for grants and HDB housing loan.\n- Must not own private residential property.\n- First-timer singles are eligible for more grants.\n\nFlat Types Available:\n- New BTO: Only 2-room Flexi flats in non-mature estates.\n- Resale: Any flat type on the open market.\n\nCPF Housing Grants Available:\n\n1. Enhanced CPF Housing Grant — Singles (EHG Singles): Up to $60,000 for eligible first-timer singles. Must have been employed continuously for 12 months before application.\n\n2. CPF Housing Grant (Singles) — Resale: Up to $40,000 for eligible first-timer SC singles buying a resale flat.\n\n3. Proximity Housing Grant (PHG) — Singles: Up to $15,000 for buying a resale flat to live with parents. Up to $10,000 for buying a resale flat within 4km of parents.\n\nHDB Housing Loan:\n- Available for eligible singles with income not exceeding $7,000/month.\n- Loan amount based on income, outstanding loans, and flat type.\n\nHow to apply:\n- Apply for an HDB Flat Eligibility (HFE) letter online via the HDB Flat Portal using Singpass.\n- The HFE letter will inform you of your eligibility and grant amounts upfront.\n- No separate grant application needed — assessed during purchase.",
+      "source_url": "https://www.hdb.gov.sg/residential/buying-a-flat/understanding-your-eligibility-and-housing-loan-options/flat-and-grant-eligibility/singles",
+      "who_is_this_for": "Singapore Citizens who are single (unmarried, widowed, or divorced), aged 35 and above, earning $7,000/month or less, and wish to buy a new 2-room Flexi BTO flat or a resale HDB flat. Must not currently own or have recently sold private residential property. PRs are not eligible to buy as singles.",
+      "how_to_apply": "Apply for an HDB Flat Eligibility (HFE) letter online at the HDB Flat Portal (flatportal.hdb.gov.sg) using Singpass. The HFE letter will confirm your flat type eligibility, grant amounts, and loan eligibility. No separate grant application is required — grants are assessed during the flat purchase process."
+    }
+  },
+
+  {
+    "_index": "datasets-hackathon-gov-schemes",
+    "_id": "HDB_GRANTS_SENIORS",
+    "_source": {
+      "scheme_id": "HDB_GRANTS_SENIORS",
+      "title": "HDB Flat Eligibility & CPF Housing Grants (Seniors)",
+      "ministry": "HDB",
+      "scheme_type": "housing_grant",
+      "life_stage": [
+        "senior",
+        "elderly"
+      ],
+      "urgency": "planned",
+      "eligibility": {
+        "citizenship": [
+          "SC"
+        ],
+        "citizenship_note": "At least one applicant must be a Singapore Citizen aged 55 and above (for short-lease 2-room Flexi) or 65 and above (for Community Care Apartment). Co-applicants or occupiers may be SPR or non-residents subject to restrictions.",
+        "housing_type": [
+          "HDB_new_BTO",
+          "HDB_resale"
+        ],
+        "income_ceiling_household": "NA",
+        "income_per_capita_ceiling": "NA",
+        "income_soft_threshold": false,
+        "employment_status": [
+          "employed",
+          "self_employed",
+          "unemployed",
+          "retired"
+        ],
+        "age_minimum": 55,
+        "age_note": "Must be aged 55 and above to buy a short-lease 2-room Flexi flat. Must be aged 65 and above to buy a Community Care Apartment (CCA). For all other flat types (resale), standard eligibility rules apply.",
+        "marital_status": [
+          "married",
+          "single",
+          "widowed",
+          "divorced"
+        ],
+        "lease_note": "Short-lease 2-room Flexi: lease from 15 to 45 years in 5-year increments. Community Care Apartment (CCA): lease from 15 to 35 years in 5-year increments. Lease selected should cover applicant to at least age 95.",
+        "ownership_restriction": "Must not currently own or have disposed of any private residential property in the 30 months before application. Existing HDB flat must be sold within 6 months of key collection if buying a new flat."
+      },
+      "grants_available": [
+        {
+          "grant_name": "CPF Housing Grant (Seniors — Short-Lease 2-Room Flexi)",
+          "max_amount_sgd": 40000,
+          "notes": "Up to $40,000 for eligible senior SC citizens buying a short-lease 2-room Flexi flat. Amount varies by citizenship status of co-applicants."
+        },
+        {
+          "grant_name": "CPF Housing Grant (Seniors — Community Care Apartment)",
+          "max_amount_sgd": 30000,
+          "notes": "Up to $30,000 for eligible senior SC citizens aged 65 and above buying a Community Care Apartment. CCAs include senior-friendly fittings and access to care services."
+        },
+        {
+          "grant_name": "Silver Housing Bonus (SHB)",
+          "max_amount_sgd": 30000,
+          "notes": "Up to $30,000 cash bonus for seniors who right-size from a larger flat to a 3-room or smaller HDB flat and top up their CPF Retirement Account with the sale proceeds. Criteria: applicant and spouse must be 55+, combined income not exceeding $14,000/month."
+        }
+      ],
+      "assistance_type": [
+        "grant",
+        "cash_bonus"
+      ],
+      "duration": "one_off",
+      "application_channel": [
+        "HDB_Flat_Portal",
+        "HFE_letter_online"
+      ],
+      "content": "HDB Flat Eligibility & CPF Housing Grants (Seniors) - HDB.gov.sg\n\nUnderstand the eligibility conditions to purchase flats designed to meet the housing needs of seniors and the CPF housing grants available, if you are a Singapore Citizen aged 55 and above.\n\nFlat Types for Seniors:\n\n1. Short-Lease 2-Room Flexi Flat:\n- Eligible applicants: SC aged 55 and above.\n- Lease: 15 to 45 years in 5-year increments. Lease selected must cover at least to age 95.\n- May apply with a spouse, child, or sibling as co-applicant.\n- Grant: Up to $40,000 CPF Housing Grant.\n\n2. Community Care Apartment (CCA):\n- Eligible applicants: SC aged 65 and above.\n- Lease: 15 to 35 years in 5-year increments.\n- Designed with senior-friendly features; includes optional bundled care services.\n- Grant: Up to $30,000 CPF Housing Grant.\n\nAll Other Flat Types (Resale):\n- Seniors may also buy resale flats of any type.\n- Standard eligibility conditions apply.\n- May be eligible for CPF Housing Grant (Families or Singles), EHG, and PHG depending on household type.\n\nSilver Housing Bonus (SHB):\n- For seniors right-sizing from a larger HDB flat to a 3-room or smaller flat.\n- Cash bonus of up to $30,000.\n- Proceeds from sale of existing flat must be used to top up CPF Retirement Account.\n- Eligibility: Applicant and spouse must both be 55 and above. Combined monthly household income must not exceed $14,000.\n\nHDB Flat Eligibility (HFE) Letter:\n- Apply for HFE letter online at HDB Flat Portal using Singpass.\n- Confirms eligibility for specific flat types and grant amounts.\n\nHow to apply:\n- Apply for an HDB Flat Eligibility (HFE) letter online via the HDB Flat Portal.\n- For Silver Housing Bonus, approach HDB Branch or CPF Board for assessment.",
+      "source_url": "https://www.hdb.gov.sg/residential/buying-a-flat/understanding-your-eligibility-and-housing-loan-options/flat-and-grant-eligibility/seniors",
+      "who_is_this_for": "Singapore Citizens aged 55 and above who wish to buy a short-lease 2-room Flexi flat, or Singapore Citizens aged 65 and above who wish to buy a Community Care Apartment (CCA). Also relevant to seniors who wish to right-size their existing HDB flat and receive the Silver Housing Bonus. Seniors may also buy resale flats under standard eligibility rules.",
+      "how_to_apply": "Apply for an HDB Flat Eligibility (HFE) letter online at the HDB Flat Portal (flatportal.hdb.gov.sg) using Singpass to confirm eligibility and grant amounts. For the Silver Housing Bonus, contact the HDB Branch directly or visit CPF Board for assessment. Existing HDB flat must be sold within 6 months of key collection for new flat purchases."
+    }
+  }
+]

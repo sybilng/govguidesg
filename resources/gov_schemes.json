@@ -1,0 +1,551 @@
+[
+  {
+    "scheme_id": "COMCARE_SMTA",
+    "title": "ComCare Short-to-Medium Term Assistance",
+    "ministry": "MSF",
+    "scheme_type": "financial_assistance",
+    "life_stage": [
+      "working_adult",
+      "family"
+    ],
+    "urgency": "immediate",
+    "eligibility": {
+      "citizenship": [
+        "SC",
+        "PR"
+      ],
+      "citizenship_note": "At least one immediate family member in the same household must be a Singapore Citizen",
+      "housing_type": [
+        "HDB_owner",
+        "HDB_rental",
+        "private"
+      ],
+      "income_ceiling_household": "NA",
+      "income_per_capita_ceiling": 800,
+      "income_soft_threshold": true,
+      "employment_status": [
+        "unemployed",
+        "low_income",
+        "unable_to_work"
+      ]
+    },
+    "assistance_type": [
+      "cash",
+      "in_kind"
+    ],
+    "duration": "short_term",
+    "application_channel": [
+      "SSO_walkin",
+      "SSO_appointment",
+      "online"
+    ],
+    "content": "ComCare Short-to-Medium-Term Assistance (SMTA) - SupportGoWhere\nComCare Short-to-Medium-Term Assistance (SMTA)\nShare link\nProvides temporary financial assistance for lower-income individuals or families who are temporarily unable to work, looking for a job or earning a low income and require assistance.\nSCHEME HIGHLIGHTS\nMonthly cash assistance\nAssistance for household bills\nEmployment assistance such as job search and/or training\nApply now / View application\nCollapse all sections\nAbout this support\n\nMonthly cash assistance for living expenses\n\nAssistance with your household bills, i.e. rental, utilities, and/or service and conservancy charges\n\nMedical assistance\u200b at public healthcare institutions\n\nEmployment assistance such as job search and/or training\n\nReferrals for other relevant services\n\nWho is this for?\n\nSingapore Citizen or Permanent Resident (at least one immediate family member in the same household must be a Singapore Citizen).\n\nHave little or no family support, savings or assets to rely on for your daily needs.\n\nLooking for work or temporarily unable to work due to illness or have to care for children, elderly or other dependants.\n\nMonthly household income per capita of $800 and below (each applicant\u2019s specific financial circumstances will be assessed).\n\nEven if your income exceeds these guidelines, you can still approach a Social Service Office (SSO) for assessment if you face financial difficulties. The SSOs will assess each household\u2019s needs, such as employment, family and finances, to ensure that the assistance we provide is holistic.\n\nHow to apply?\n\nWatch this ComCare Financial Assistance Application Instructions video which provides applicants with information on the requirements of the ComCare application process and applicants' responsibilities while on assistance.\n\nTo apply:\n\nOnline via SupportGoWhere\n\nAlternatively, visit your nearest Social Service Office to apply in person.\n\nIf you need help with your application, please refer to this step-by-step video guide.\n\nEach SSO administers ComCare financial assistance and helps applicants to access other forms of assistance they may need, such as employment assistance or family services.\n\nYou'll need to provide:\n\nUpdated bank account passbook(s) / statement(s) of applicant and all household members, showing clearly the latest transaction details of at least 1 month\n\nOther supporting documents, if relevant:\n\nYour identity card or birth certificate (of applicant and all household members)\n(Note: NRIC / FIN of main applicants will not be required for online applications as the login will be via Singpass. If applicants / household members had provided these identification documents in earlier ComCare applications, they will not be required again.)\n\nLatest utility bill(s) (e.g. Singapore Power (SP), private electricity retailers)\n\nLatest Medical Certificate (with duration and fitness for work status)\n\nPay-slips / Employment contract (for employment without CPF contributions)\n\nLatest employment / termination letter (for recent changes in employment status)\n\nInsurance Letter (for lump-sum / regular payouts by private insurer)\n\nAny other supporting documents\n\nThe collection, use or disclosure of personal data of relevant individuals was applied in the development of policies and services for lower-income households. In addition to the Personal Data Protection Act, there exists strict policies, processes and safeguards in place to ensure the proper use and protection of personal data by the Government.\n\nWhere can I find help?\n\nComCare Hotline: 1800 222 0000\n\nAirtime charges apply for mobile calls to 1800 service lines. Calls are free of charge only if made from regular land lines in Singapore.\n\nAsk_SSO@msf.gov.sg\n\nVisit your nearest Social Service Office\n\nScheme last updated 30 Dec 2025\nSUPPORT RECOMMENDER\nAnswer a few questions to find schemes and services you may be eligible for.\nCheck now",
+    "source_url": "https://supportgowhere.life.gov.sg/schemes/COMCARE-SMTA/comcare-short-to-medium-term-assistance-smta",
+    "scraped_income_values": [
+      "1800",
+      "1",
+      "$800",
+      "800"
+    ],
+    "who_is_this_for": "Singapore Citizen or Permanent Resident (at least one immediate family member in the same household must be a Singapore Citizen).\n\nHave little or no family support, savings or assets to rely on for your daily needs.\n\nLooking for work or temporarily unable to work due to illness or have to care for children, elderly or other dependants.\n\nMonthly household income per capita of $800 and below (each applicant\u2019s specific financial circumstances will be assessed).\n\nEven if your income exceeds these guidelines, you can still approach a Social Service Office (SSO) for assessment if you face financial difficulties. The SSOs will assess each household\u2019s needs, such as employment, family and finances, to ensure that the assistance we provide is holistic.",
+    "how_to_apply": "Watch this ComCare Financial Assistance Application Instructions video which provides applicants with information on the requirements of the ComCare application process and applicants' responsibilities while on assistance.\n\nTo apply:\n\nOnline via SupportGoWhere\n\nAlternatively, visit your nearest Social Service Office to apply in person.\n\nIf you need help with your application, please refer to this step-by-step video guide.\n\nEach SSO administers ComCare financial assistance and helps applicants to access other forms of assistance they may need, such as employment assistance or family services.\n\nYou'll need to provide:\n\nUpdated bank account passbook(s) / statement(s) of applicant and all household members, showing clearly the latest transaction details of at least 1 month\n\nOther supporting documents, if relevant:\n\nYour identity card or birth certificate (of applicant and all household members)\n(Note: NRIC / FIN of main applicants will not be required for online applications as the login will be via Singpass. If applicants / household members had provided these identification documents in earlier ComCare applications, they will not be required again.)\n\nLatest utility bill(s) (e.g. Singapore Power (SP), private electricity retailers)\n\nLatest Medical Certificate (with duration and fitness for work status)\n\nPay-slips / Employment contract (for employment without CPF contributions)\n\nLatest employment / termination letter (for recent changes in employment status)\n\nInsurance Letter (for lump-sum / regular payouts by private insurer)\n\nAny other supporting documents\n\nThe collection, use or disclosure of personal data of relevant individuals was applied in the development of policies and services for lower-income households. In addition to the Personal Data Protection Act, there exists strict policies, processes and safeguards in place to ensure the proper use and protection of personal data by the Government."
+  },
+  {
+    "scheme_id": "GSTV_CASH",
+    "title": "GST Voucher (GSTV) - Cash",
+    "ministry": "MOF",
+    "scheme_type": "financial_assistance",
+    "life_stage": [
+      "working_adult",
+      "senior"
+    ],
+    "urgency": "regular",
+    "eligibility": {
+      "citizenship": [
+        "SC"
+      ],
+      "citizenship_note": "Must be Singapore Citizen aged 21 years or above",
+      "housing_type": [
+        "HDB_owner",
+        "HDB_rental"
+      ],
+      "housing_annual_value_max": 31000,
+      "income_ceiling_annual": 39000,
+      "income_soft_threshold": false,
+      "property_ownership_limit": 1
+    },
+    "assistance_type": [
+      "cash"
+    ],
+    "duration": "annual",
+    "application_channel": [
+      "automatic"
+    ],
+    "content": "GST Voucher (GSTV) \u2013 Cash - SupportGoWhere\nGST Voucher (GSTV) \u2013 Cash\nShare link\nEnhanced cash payouts up to $850 from 2024, to help lower-income Singaporeans, residing in Singapore, with their daily living expenses.\nSCHEME HIGHLIGHTS\nEnhanced cash payouts up to $850 from 2024\nPayouts will be disbursed in August each year\nCollapse all sections\nAbout this support\n\nCash payouts of $450 or $850 from 2024\n\nPayouts to be disbursed in August each year\n\nWho is this for?\n\nFor GSTV \u2013 Cash Payout in 2025\n\nSingapore Citizen residing in Singapore;\n\nAged 21 and above in 2025;\n\nAssessable Income for Year of Assessment 2024 must not exceed $39,000;\n\nAnnual Value (AV) of home (as indicated on NRIC) not exceeding $31,000 as at 31 December 2024; and\n\nDoes not own more than one property.\n\nHow to apply?\n\nNo application needed if you have previously signed-up for past GSTV payouts\n\nIf you have never signed-up for past GSTV payouts, you can apply by logging in to the e-services on the govbenefits portal\n\nWhere can I find help?\n\nView more details\n\n1800 222 2888\n\nAirtime charges apply for mobile calls to 1800 service lines. Calls are free of charge only if made from regular land lines in Singapore.\n\nContact us\n\nScheme last updated 22 Oct 2025\nSUPPORT RECOMMENDER\nAnswer a few questions to find schemes and services you may be eligible for.\nCheck now",
+    "source_url": "https://supportgowhere.life.gov.sg/schemes/GSTV-CASH/gst-voucher-gstv-cash",
+    "scraped_income_values": [
+      "2024",
+      "850",
+      "$450",
+      "$31,000",
+      "$39,000",
+      "$850"
+    ],
+    "who_is_this_for": "For GSTV \u2013 Cash Payout in 2025\n\nSingapore Citizen residing in Singapore;\n\nAged 21 and above in 2025;\n\nAssessable Income for Year of Assessment 2024 must not exceed $39,000;\n\nAnnual Value (AV) of home (as indicated on NRIC) not exceeding $31,000 as at 31 December 2024; and\n\nDoes not own more than one property.",
+    "how_to_apply": "No application needed if you have previously signed-up for past GSTV payouts\n\nIf you have never signed-up for past GSTV payouts, you can apply by logging in to the e-services on the govbenefits portal"
+  },
+  {
+    "scheme_id": "CDC_VOUCHERS",
+    "title": "Community Development Council (CDC) Vouchers",
+    "ministry": "PA",
+    "scheme_type": "vouchers",
+    "life_stage": [
+      "working_adult",
+      "family",
+      "senior"
+    ],
+    "urgency": "regular",
+    "eligibility": {
+      "citizenship": [
+        "SC"
+      ],
+      "citizenship_note": "Every household with at least one Singapore Citizen qualifies",
+      "housing_type": [
+        "HDB_owner",
+        "HDB_rental",
+        "private"
+      ],
+      "income_soft_threshold": false
+    },
+    "assistance_type": [
+      "vouchers"
+    ],
+    "duration": "annual",
+    "application_channel": [
+      "online"
+    ],
+    "content": "Community Development Council (CDC) Vouchers - SupportGoWhere\nCommunity Development Council (CDC) Vouchers\nShare link\nCan be used at participating heartland merchants, hawkers, and supermarkets.\nSCHEME HIGHLIGHTS\n$500 in CDC Vouchers in January 2027\nEligible Singaporean households can claim their vouchers via RedeemSG website\nNo application needed\nCollapse all sections\nAbout this support\n\nEach Singaporean household can claim $500 in CDC Vouchers in January 2027\n\nThe vouchers are allocated equally for spending at participating heartland merchants, hawkers, and supermarkets\n\nWho is this for?\n\nHousehold with at least 1 Singapore Citizen\n\nHow to apply?\n\nNo application needed\n\nFind out how to claim your CDC vouchers\n\nWhere can I find help?\n\nView more details\n\nPA Contact Centre: 6225 5322\n\nSubmit an enquiry\n\nVisit your nearest Community Centre/Club\n\nScheme last updated 06 Mar 2026\nSUPPORT RECOMMENDER\nAnswer a few questions to find schemes and services you may be eligible for.\nCheck now",
+    "source_url": "https://supportgowhere.life.gov.sg/schemes/CDC/community-development-council-cdc-vouchers",
+    "scraped_income_values": [
+      "$500"
+    ],
+    "who_is_this_for": "Household with at least 1 Singapore Citizen",
+    "how_to_apply": "No application needed\n\nFind out how to claim your CDC vouchers"
+  },
+  {
+    "scheme_id": "WIS",
+    "title": "Workfare Income Supplement (WIS) Scheme",
+    "ministry": "MOM",
+    "scheme_type": "financial_assistance",
+    "life_stage": [
+      "working_adult"
+    ],
+    "urgency": "regular",
+    "eligibility": {
+      "citizenship": [
+        "SC"
+      ],
+      "citizenship_note": "Must be Singapore Citizen",
+      "housing_type": [
+        "HDB_owner",
+        "HDB_rental"
+      ],
+      "housing_annual_value_max": 21000,
+      "income_ceiling_gross_monthly": 3000,
+      "income_minimum_monthly": 500,
+      "income_soft_threshold": false,
+      "employment_status": [
+        "employed",
+        "self_employed",
+        "platform_worker"
+      ],
+      "age_minimum": 30
+    },
+    "assistance_type": [
+      "cash",
+      "CPF_topup"
+    ],
+    "duration": "ongoing",
+    "application_channel": [
+      "automatic"
+    ],
+    "content": "Workfare Income Supplement (WIS) Scheme - SupportGoWhere\nWorkfare Income Supplement (WIS) Scheme\nShare link\nSupplements eligible workers' income and CPF savings through cash and CPF payments.\nSCHEME HIGHLIGHTS\nEmployees: payment of up to S$4,900 per year from 2025 (40% cash, 60% in CPF)\nSelf-employed persons and Platform Workers: payment of up to S$2,800 per year (2023 and 2024) and up to S$3,267 per year from 2025 (10% cash, 90% in MediSave)\nFrom 2029, eligible Platform Workers whose CPF contribution rates fully align with that of employees will receive higher WIS payments at the same level as employees\nNo application needed for employees and platform workers; eligibility is assessed based on the income declared by your employer and platform operator\nCollapse all sections\nAbout this support\n\nEmployees\n\nFrom Work Year 2025, monthly payments increased to up to S$4,900 per year (40% cash, 60% in CPF)\n\nSelf-employed persons and Platform Workers\n\nAnnual payment of up to S$2,800 (10% cash, 90% in MediSave)\n\nFrom Work Year 2025, annual payment increased to up to S$3,267 (10% cash, 90% in MediSave)\n\nFrom Work Year 2029, eligible Platform Workers whose CPF contribution rates fully align with that of employees will receive higher WIS payments at the same level as employees\n\nWho is this for?\n\nEligibility criteria from Work Year 2025\n\n30 years old and above as of 31 December of the Work Year\n\nSingapore Citizen\n\nEmployee, self-employed person or platform worker\n\nGross monthly income of S$500 to S$3,000 (if married, assessable income of applicant's spouse must not exceed S$70,000), for the month worked\n\nAverage gross monthly income of not more than S$3,000 in the past 12 months as an employee or platform worker\n\nLives in a property with an annual value of up to S$21,000, as at 31 December of the preceding year\n\nDoes not own more than 1 property (if married, applicant and spouse must not own more than 1 property)\n\nEligibility criteria (Work Year 2023-2024)\n\n30 years old and above as of 31 December of the Work Year\n\nSingapore Citizen\n\nEmployee or self-employed person\n\nGross monthly income of S$500 to S$2,500 (if married, assessable income of applicant's spouse must not exceed S$70,000) for the month worked\n\nAverage gross monthly income of not more than S$2,500 in the past 12 months as an employee\n\nLives in a property with an annual value of up to S$21,000 (was S$13,000 for Work year 2023), as at 31 December of the preceding year\n\nDoes not own more than 1 property (if married, applicant and spouse must not own more than 1 property)\n\nHow to apply?\n\n\u00a0Employees\n\nNo application required\n\nYour WIS eligibility will be automatically assessed based on the income declared by your employer(s) for work done in that month\n\nSelf-employed persons\n\nYou will need to declare your income to IRAS and make the required MediSave contributions.\n\nPlatform workers\n\nNo application required\n\nYour WIS eligibility will be automatically assessed based on the net earnings declared by your platform operator(s) for work done in that month\n\nWhere can I find help?\n\nView more details\n\nCPFB Hotline: 1800 227 1188\n\nTo avoid waiting on the line, you may book an appointment here.\n\nAirtime charges apply for mobile calls to 1800 service lines. Calls are free of charge only if made from regular land lines in Singapore.\n\nSubmit an enquiry\n\nVisit your nearest branch\n\nNote: By appointment only\n\nScheme last updated 25 Feb 2026\nSUPPORT RECOMMENDER\nAnswer a few questions to find schemes and services you may be eligible for.\nCheck now",
+    "source_url": "https://supportgowhere.life.gov.sg/schemes/E-WIS/workfare-income-supplement-wis-scheme",
+    "scraped_income_values": [
+      "1800",
+      "3,000",
+      "$4,900",
+      "$2,800",
+      "70,000",
+      "$3,000",
+      "2,500",
+      "4,900",
+      "$70,000",
+      "$21,000",
+      "$13,000",
+      "500",
+      "$2,500",
+      "$21,000,",
+      "$500",
+      "$3,267",
+      "2025,"
+    ],
+    "who_is_this_for": "Eligibility criteria from Work Year 2025\n\n30 years old and above as of 31 December of the Work Year\n\nSingapore Citizen\n\nEmployee, self-employed person or platform worker\n\nGross monthly income of S$500 to S$3,000 (if married, assessable income of applicant's spouse must not exceed S$70,000), for the month worked\n\nAverage gross monthly income of not more than S$3,000 in the past 12 months as an employee or platform worker\n\nLives in a property with an annual value of up to S$21,000, as at 31 December of the preceding year\n\nDoes not own more than 1 property (if married, applicant and spouse must not own more than 1 property)\n\nEligibility criteria (Work Year 2023-2024)\n\n30 years old and above as of 31 December of the Work Year\n\nSingapore Citizen\n\nEmployee or self-employed person\n\nGross monthly income of S$500 to S$2,500 (if married, assessable income of applicant's spouse must not exceed S$70,000) for the month worked\n\nAverage gross monthly income of not more than S$2,500 in the past 12 months as an employee\n\nLives in a property with an annual value of up to S$21,000 (was S$13,000 for Work year 2023), as at 31 December of the preceding year\n\nDoes not own more than 1 property (if married, applicant and spouse must not own more than 1 property)",
+    "how_to_apply": "Employees\n\nNo application required\n\nYour WIS eligibility will be automatically assessed based on the income declared by your employer(s) for work done in that month\n\nSelf-employed persons\n\nYou will need to declare your income to IRAS and make the required MediSave contributions.\n\nPlatform workers\n\nNo application required\n\nYour WIS eligibility will be automatically assessed based on the net earnings declared by your platform operator(s) for work done in that month"
+  },
+  {
+    "scheme_id": "SKILLSFUTURE_JS",
+    "title": "SkillsFuture Jobseeker Support",
+    "ministry": "MOM",
+    "scheme_type": "financial_assistance",
+    "life_stage": [
+      "working_adult"
+    ],
+    "urgency": "immediate",
+    "eligibility": {
+      "citizenship": [
+        "SC"
+      ],
+      "citizenship_note": "Singapore Citizens from April 2025; PRs from Q1 2026",
+      "housing_type": [
+        "HDB_owner",
+        "HDB_rental",
+        "private"
+      ],
+      "housing_annual_value_max": 31000,
+      "income_ceiling_average_monthly": 5000,
+      "income_soft_threshold": false,
+      "employment_status": [
+        "involuntarily_unemployed"
+      ],
+      "age_minimum": 21,
+      "employment_history_note": "Must have been employed in Singapore for at least 6 months in the past 12 months"
+    },
+    "assistance_type": [
+      "cash"
+    ],
+    "duration": "short_term",
+    "max_assistance_amount": 6000,
+    "max_duration_months": 6,
+    "application_channel": [
+      "online"
+    ],
+    "content": "A Singapore Government Agency Website\nHow to identify\nSwitch to Employer\nSearch Jobs\nGain Insights\nExplore Paths\nJoin Events\nApply Scheme\nNEW!\nLogin\nGovernment officials will NEVER ask you to transfer money or disclose bank log-in details over a phone call. Call the 24/7 ScamShield Helpline at 1799 if you are unsure if something is a scam.\nJob loss is not permanent. Take action, stay committed, and persevere.\nDon't navigate job loss alone. Receive guided support on your job search, and redeem payouts upon meeting targets.\nCheck eligibility\nLog in to earn points\nWhat is the SkillsFuture Jobseeker Support scheme?\n\nLosing your job can be stressful. The SkillsFuture Jobseeker Support scheme offers up to $6,000 over six months to eligible individuals who have lost their jobs and are actively job searching. Participants will receive guided support for relevant job search activities and earn points along the way. They can redeem payouts once they reach their monthly points targets.\n\nWho is eligible\n\nYou must meet the following criteria:\n\nSingapore Citizen or Permanent Resident\nAt least 21 years old as of year of application\nPast average gross monthly income of up to $5,000 in the past 12 months \u24d8\nAnnual Value of your residential property in Singapore is $31,000 or less\nNo payout from this scheme in the past 3 years\nLost your job due to involuntary reasons \u24d8\nPrior to losing your job, be employed and worked in Singapore for at least 6 months out of the past 12 months at the point of application \u24d8\nCheck eligibility\nWhat you\u2019ll need\n\nIf you meet the eligibility criteria above, you can apply for the scheme.\n\nYou must submit the following two documents:\n\nOfficial letter or notification of termination/dismissal by former employer\nCPF Transaction History for the past 15 months, filtered to only include Employment Contributions \u24d8\n\nIf applicable (optional):\n\nMedical Certificate or Letter from Medical Institution/Doctor, if termination was due to medical reason\n\nPlease include both mandatory documents with your application. Your application will be rejected if there are missing documents. The processing time may take up to 10 days and you will be informed of the outcome via email.\n\nWatch video on eligibility and application process.\nHow it works\n\nParticipate in various supported activities relevant to your job search and earn points. Hit the monthly points targets to redeem cash payouts.\n\nEarn points, hit target, redeem cash payout for the month\n\nIf your past average gross monthly income is lower than the amount listed, you will receive your past average gross monthly income instead.\n\nWatch video on how to earn points.\nMonth 1\nTarget: Earn 10 points\nCash payout of up to $1,500\nMonth 2\nTarget: Earn 10 points\nCash payout of up to $1,250\nMonth 3\nTarget: Earn 10 points\nCash payout of up to $1,000\nMonths 4 to 6\nTarget: Earn 5 points per month\nCash payouts of up to $750 per month\n=\nTotal payout of up to $6,000 over 6 months\nGetting started on activities\n\nThese examples are just one of the approaches you can take to hit the points targets. You are encouraged to choose activities that best fit your current job search circumstance.\n\nPreparing next steps\nRecently retrenched\nJust starting on your job search journey\nExploring career change\nRetrenched and taking the opportunity to consider a different career for yourself\nActively seeking employment\nHave been retrenched for a few months\nUnsure what else you can do\nExample of activities to complete\nAttend a career coaching session\n+ 4 points\nChart your career with CareersFinder\n+ 2 points\nBrowse 2 career-related online articles\n+ 2 points\nAttend a career-related seminar\n+ 2 points\nMonths 1, 2, or 3\nTarget achieved!\n\n10 points\n\nper month\n\nAttend 2 career fairs\n+ 4 points\nNetwork with an Industry Professional\n+ 3 points\nAttend an employment-related workshop\n+ 2 points\nSubscribe to the WSG Jobs and Career Advice telegram channel\n+ 1 point\nMonths 1, 2, or 3\nTarget achieved!\n\n10 points\n\nper month\n\nChart your career with CareersFinder\n+ 2 points\nNetwork with an Industry Professional\n+ 3 points\nMonths 4, 5, or 6\nTarget achieved!\n\n5 points\n\nper month\n\nView full list of activities\nWatch video on who qualifies and what support looks like.\nHow you\u2019ll receive payouts\nPayouts will be credited to your PayNow-NRIC linked bank account\nFor information on how to register, refer to these instructions\nHave questions on the scheme?\nWatch our video on the scheme or read our information brochure in English, \u4e2d\u6587, Melayu, \u0ba4\u0bae\u0bbf\u0bb4\u0bcd\nView list of Frequently Asked Questions (FAQs)\nSubmit your enquiries via our Service Portal\nNeed to speak to someone? You can contact our hotline at 6883 5885 for more information. You can also visit Careers Connect at Lifelong Learning Institute\n\nMet the eligibility criteria above to apply for the SkillsFuture Jobseeker Support scheme?\n\nLog in to apply\n\nA collaboration between\n\nPowered by\n\nMyCareersFuture\n\nAbout Us\nSearch Jobs\nContact Us\nFeedback\nFAQ\nReport Vulnerability\nPrivacy Statement\nTerms of Use\n\n\u00a9 2026, Government of Singapore\n\nLast updated 05 Mar 2026",
+    "source_url": "https://jobseekersupport.mycareersfuture.gov.sg/",
+    "who_is_this_for": "You must meet the following criteria:\n\nSingapore Citizen or Permanent Resident\nAt least 21 years old as of year of application\nPast average gross monthly income of up to $5,000 in the past 12 months \u24d8\nAnnual Value of your residential property in Singapore is $31,000 or less\nNo payout from this scheme in the past 3 years\nLost your job due to involuntary reasons \u24d8\nPrior to losing your job, be employed and worked in Singapore for at least 6 months out of the past 12 months at the point of application \u24d8"
+  },
+  {
+    "scheme_id": "U_SAVE",
+    "title": "U-Save Rebate",
+    "ministry": "MOF",
+    "scheme_type": "rebate",
+    "life_stage": [
+      "working_adult",
+      "family",
+      "senior"
+    ],
+    "urgency": "regular",
+    "eligibility": {
+      "citizenship": [
+        "SC"
+      ],
+      "citizenship_note": "Must be Singaporean household living in HDB flat",
+      "housing_type": [
+        "HDB_owner",
+        "HDB_rental"
+      ],
+      "income_soft_threshold": false,
+      "property_ownership_limit": 1
+    },
+    "assistance_type": [
+      "rebate"
+    ],
+    "duration": "annual",
+    "application_channel": [
+      "automatic"
+    ],
+    "content": "U-Save - SupportGoWhere\nU-Save\nShare link\nQuarterly rebates to offset HDB households\u2019 utilities expenses. In FY2026, eligible households will receive up to $570 in U-Save rebates.\nSCHEME HIGHLIGHTS\n$330 to $570 in U-Save rebates for eligible HDB households\nRebates will be credited quarterly\nNo application needed\nCollapse all sections\nAbout this support\n\nGST Voucher (GSTV) \u2013 U-Save\n\n$220 to $380 in GSTV \u2013 U-Save for eligible HDB households\n\nWill be credited in April, July, October 2026, and January 2027\n\nBudget 2026 U-Save\n\n$110 to $190 for eligible HDB households on top of GSTV \u2013 U-Save, which helps households with utilities expenses, cushioning the impact of higher utility bills due to an increase in carbon tax from 2026\n\nWill be credited to eligible households at the same time as the GSTV \u2013 U-Save, in April and July 2026\n\nWho is this for?\n\nSingaporean households living in HDB flats\n\nIf the HDB flat is partially rented out or not rented out, there must be at least 1 Singapore Citizen owner or occupier in the household\n\nIf the entire HDB flat is rented out, there must be at least 1 Singapore Citizen tenant\n\nHousehold members living in the same flat must not own or have any interest in more than 1 property\n\nHow to apply?\n\nNo application needed\n\nU-Save will be credited directly into eligible households\u2019 utilities accounts with SP Services\n\nWhere can I find help?\n\nGSTV \u2013 U-Save\n\nBudget 2026 U-Save: More details will be provided when available\n\nSingapore Power: 6671 7117\n\nSubmit an enquiry\n\nScheme last updated 05 Mar 2026\nSUPPORT RECOMMENDER\nAnswer a few questions to find schemes and services you may be eligible for.\nCheck now",
+    "source_url": "https://supportgowhere.life.gov.sg/schemes/U-SAVE/u-save",
+    "scraped_income_values": [
+      "$110",
+      "$220",
+      "$190",
+      "$570",
+      "$380",
+      "$330"
+    ],
+    "who_is_this_for": "Singaporean households living in HDB flats\n\nIf the HDB flat is partially rented out or not rented out, there must be at least 1 Singapore Citizen owner or occupier in the household\n\nIf the entire HDB flat is rented out, there must be at least 1 Singapore Citizen tenant\n\nHousehold members living in the same flat must not own or have any interest in more than 1 property",
+    "how_to_apply": "No application needed\n\nU-Save will be credited directly into eligible households\u2019 utilities accounts with SP Services"
+  },
+  {
+    "scheme_id": "CDA",
+    "title": "Child Development Account (CDA)",
+    "ministry": "MSF",
+    "scheme_type": "savings_grant",
+    "life_stage": [
+      "family"
+    ],
+    "urgency": "regular",
+    "eligibility": {
+      "citizenship": [
+        "SC"
+      ],
+      "citizenship_note": "For Singapore Citizen children born on or after 24 March 2016",
+      "income_soft_threshold": false
+    },
+    "assistance_type": [
+      "savings_grant",
+      "matching"
+    ],
+    "duration": "ongoing",
+    "application_channel": [
+      "online",
+      "bank_app"
+    ],
+    "content": "Baby Bonus Child Development Account (CDA)\nHome\nFamily and parenting\nBenefits and support\nBaby Bonus Scheme\nBaby Bonus Child Development Account (CDA)\nOn this page\n\nOverview\n\nBenefits\n\nHow to open your CDA\n\nUsing CDA funds\n\nCDA closure process\n\nChild Development Co-Savings Legislation\n\nQuick links\n\u00a0Family View\n\u00a0Baby Bonus account services\nOverview\n\nThe CDA supports children's education and healthcare needs, encourages long-term planning for child development, and is designed to ensure funds directly benefit the child's growth\n\nCDA funds can only be used at Approved Institutions (AIs) for expenses like preschool fees and medical bills. It cannot be withdrawn as cash.\nYou can save into and use the CDA until 31 December of the year your child turns 12. After that, it\u2019ll be closed and transferred to the Post-Secondary Education Account (PSEA).\nTo open a CDA, you must do so with your selected bank after your child is enrolled into the Baby Bonus Scheme. Check your email or LifeSG app inbox for instructions.\n\nTo view your child\u2019s CDA details and Baby Bonus benefits, go to Family View on Parent Portal Services. Singpass login will be required.\n\nBenefits\nFirst Step Grant\n\nThe First Step Grant is a one-off payment that is automatically deposited into the CDA within 2 weeks of the account opening, excluding public holidays. No initial deposit is required to receive or use the grant.\n\nEligibility\nSingapore citizen children born on or after 24 March 2016.\nChildren of single unwed parents born on or after 1 September 2016.\nGovernment co-matching\n\nFor every dollar deposited into the CDA, the government will co-match up to a cap. For example, if you deposit $10, the government will contribute $10. The co-matching contribution will be credited into the CDA within 2 weeks of your deposit, excluding public holidays.\n\nThe co-matching cap depends on your child's birth order or date of birth. You can check your child\u2019s eligibility to find out their Government co-matching cap.\n\nOverview of CDA benefits by birth order\nFirst child\nTotal CDA amount: $9,000\n$5,000 CDA First Step Grant\n$4,000 Government co-matching cap\nSecond child\nTotal CDA amount: $12,000\n$5,000 CDA First Step Grant\n$7,000 Government co-matching cap\nThird and fourth child\nTotal CDA amount: $19,000\n$10,000 CDA First Step Grant*\n$9,000 Government co-matching cap\nFifth and subsequent child\nTotal CDA amount: $25,000\n$10,000 CDA First Step Grant*\n$15,000 Government co-matching cap\n\n*Third and subsequent Singapore citizen children born from 18 February 2025 will receive an increased First Step Grant of $10,000 (up from $5,000) under the Large Families Scheme.\n\nHow to open your CDA\n\nOnce successfully enrolled into the Baby Bonus Scheme, the applicant will receive an email and LifeSG app notification. It\u2019ll provide instructions on how to open the CDA and CSA at the same time. Opening of these accounts will be done through the bank\u2019s mobile app or website.\n\nThe parent who registers the child\u2019s birth or applies for Baby Bonus will be the CDA trustee and CSA joint account holder.\nChoosing a bank\nIf you choose POSB/DBS or OCBC: you must be an existing customer with an active account to open the CDA and CSA through their online banking portal or mobile app.\nIf you choose UOB: you do not need to be an existing customer to open the CDA and CSA through their online banking portal or mobile app. However, if you\u2019re a Singapore citizen with an overseas address or a foreigner, you must visit a UOB branch in person to open the CDA and CSA.\n\nIf you have any difficulties with your banking portal or bank app, please approach your bank for assistance.\n\nUsing CDA funds\n\nCDA funds can only be used at Approved Institutions (AIs) such as childcare centres, kindergartens, and healthcare providers. You can search for AIs, or view the list of approved CDA expenses.\n\nAI categories and approved uses\nChildminding operators\n\nFees for childminding services\nExcludes: miscellaneous expenses such as diapers, deposits, and meal provisions\nChild care centres and kindergartens\n\nRegistration fees, programme fees, and deposits\nRefer to list of approved incidental charges in Appendix 1\nMedical institutions\n\nMedical services provided and medication prescribed\nThese must be provided and prescribed by a medical practitioner employed by the approved medical institution\nAssistive Technology Devices (ATD) providers\n\nPayment for:\n\nPurchase or rental of ATDs and accessories as recommended by a health practitioner, allied health professional, or social worker\nMaintenance or repair of ATDs\nProfessional assessment services in relation to the purchase, rental, or loan of ATDs\nSpecial Education (SPED) Schools and Early Intervention Centres\n\nRefer to list of approved fees in Appendix 2\nCDA closure process\nIn the year your child turns 12\n1\nBefore the CDA closes\nIn August and October \u2013 The Ministry of Social and Family Development (MSF) will notify parents about the CDA closure process. Use the Family View to check your child's CDA balance and remaining co-matching cap.\nBy 15 December \u2013 This is the last day for you to:\nsubmit CDA service requests, such as change of CDA trustee.\nmake deposits into the CDA to receive Government co-matching without delay.\n2\nWhen the CDA closes\nOn 31 December \u2013 The CDA will close.\nAny unused CDA funds will be automatically transferred to the Post-Secondary Education Account (PSEA) under the Ministry of Education (MOE), up to the child\u2019s PSEA cap.\nIn the year your child turns 13\n3\nAfter the CDA has closed\nIn February\u00a0\u2013 MSF will inform CDA trustees with excess balance above the PSEA cap about details on the refund process.\nMOE will notify parents once the PSEA has been opened. Find out more about\u00a0PSEA and how you can use it.\nChild Development Co-Savings Legislation\nChild Development Co-Savings Act\nChild Development Co-Savings Regulations",
+    "source_url": "https://www.life.gov.sg/family-parenting/benefits-support/baby-bonus-scheme/cda"
+  },
+  {
+    "scheme_id": "KIFAS",
+    "title": "Kindergarten Fee Assistance Scheme (KiFAS)",
+    "ministry": "ECDA",
+    "scheme_type": "subsidy",
+    "life_stage": [
+      "family"
+    ],
+    "urgency": "regular",
+    "eligibility": {
+      "citizenship": [
+        "SC"
+      ],
+      "citizenship_note": "For Singapore Citizen children enrolled at AOP or MOE kindergarten",
+      "housing_type": [
+        "HDB_owner",
+        "HDB_rental",
+        "private"
+      ],
+      "income_ceiling_household": 12000,
+      "income_per_capita_ceiling": 3000,
+      "income_soft_threshold": true
+    },
+    "assistance_type": [
+      "subsidy"
+    ],
+    "duration": "ongoing",
+    "application_channel": [
+      "kindergarten"
+    ],
+    "content": "Kindergarten Fee Assistance Scheme (KiFAS) and KiFAS Startup Grant (SUG) - SupportGoWhere\nKindergarten Fee Assistance Scheme (KiFAS) and KiFAS Startup Grant (SUG)\nShare link\nProvides subsidies for kindergarten programmes to ensure affordability for low and middle-income Singapore Citizen families, along with an annual KiFAS Start-Up Grant (SUG) to assist low-income families with initial costs.\nSCHEME HIGHLIGHTS\nSubsidies range between $17 and $161 per month\nEligible families will receive an additional yearly SUG (capped at $240 per year) to cover initial costs\nApply at your child's kindergarten\nCollapse all sections\nAbout this support\n\nSubsidies range between $17 and $161 per month\n\nSubsidy amount depends on monthly household income, and will be directly disbursed to the child's kindergarten\n\nEligible applicants will receive a yearly KiFAS SUG capped at $240 per year to help cover initial costs such as registration fee, deposit, school uniform, insurance, and educational material fees, in addition to the basic subsidies\n\nWho is this for?\n\nChild must be a Singapore Citizen\n\nEnrolled in an Anchor Operator or Ministry of Education Kindergarten\n\nMonthly household income of up to $12,000, or monthly household income per capita of up to $3,000 for larger families with 5 or more family members in the same household\n\nFrom 1 January 2027, monthly household income thresholds will be raised to $15,000, or $3,400 per capita\n\nYearly SUG:\n\nApplicants with monthly household income of up to $1,900, or monthly household income per capita of up to $650 for larger families with 5 or more family members in the same household, can further apply for SUG\n\nEach application is assessed on a case-by-case basis\n\nHow to apply?\n\nApply through your child's kindergarten\n\nComplete the KiFAS application form (KF1)\n\nSubmit the completed form and the relevant supporting documents to ECDA through your child's kindergarten\n\nProvide your contact number and email address\n\nWhere can I find help?\n\nView more details\n\nECDA hotline: 6735 9213\n\nSubmit an enquiry\n\nECDA office\n51 Cuppage Road\n#08-01\nSingapore 229469\n\nScheme last updated 06 Mar 2026\nSUPPORT RECOMMENDER\nAnswer a few questions to find schemes and services you may be eligible for.\nCheck now",
+    "source_url": "https://supportgowhere.life.gov.sg/schemes/KIFAS/kindergarten-fee-assistance-scheme-kifas-kifas-startup-grant-sug",
+    "scraped_income_values": [
+      "12,000,",
+      "240",
+      "3,000",
+      "$1,900,",
+      "$240",
+      "$3,000",
+      "$161 per month",
+      "$3,400",
+      "$650",
+      "$15,000,",
+      "17",
+      "650",
+      "15,000,",
+      "1,900,",
+      "$17",
+      "$12,000,"
+    ],
+    "who_is_this_for": "Child must be a Singapore Citizen\n\nEnrolled in an Anchor Operator or Ministry of Education Kindergarten\n\nMonthly household income of up to $12,000, or monthly household income per capita of up to $3,000 for larger families with 5 or more family members in the same household\n\nFrom 1 January 2027, monthly household income thresholds will be raised to $15,000, or $3,400 per capita\n\nYearly SUG:\n\nApplicants with monthly household income of up to $1,900, or monthly household income per capita of up to $650 for larger families with 5 or more family members in the same household, can further apply for SUG\n\nEach application is assessed on a case-by-case basis",
+    "how_to_apply": "Apply through your child's kindergarten\n\nComplete the KiFAS application form (KF1)\n\nSubmit the completed form and the relevant supporting documents to ECDA through your child's kindergarten\n\nProvide your contact number and email address"
+  },
+  {
+    "scheme_id": "COMCARE_LTA",
+    "title": "ComCare Long-Term Assistance (LTA)",
+    "ministry": "MSF",
+    "scheme_type": "financial_assistance",
+    "life_stage": [
+      "senior",
+      "disabled"
+    ],
+    "urgency": "immediate",
+    "eligibility": {
+      "citizenship": [
+        "SC",
+        "PR"
+      ],
+      "citizenship_note": "Singapore Citizens and PRs",
+      "housing_type": [
+        "HDB_owner",
+        "HDB_rental",
+        "private"
+      ],
+      "income_ceiling_household": 1900,
+      "income_per_capita_ceiling": 650,
+      "income_soft_threshold": true,
+      "employment_status": [
+        "permanently_unable_to_work"
+      ]
+    },
+    "assistance_type": [
+      "cash",
+      "in_kind"
+    ],
+    "duration": "long_term",
+    "application_channel": [
+      "SSO_walkin",
+      "SSO_appointment"
+    ],
+    "content": "ComCare Long Term Assistance (LTA) - SupportGoWhere\nComCare Long Term Assistance (LTA)\nShare link\nProvides long-term support to those permanently unable to work due to old age, illness or disability, and have inadequate family support or savings to rely on for daily needs.\nSCHEME HIGHLIGHTS\nMonthly cash assistance\nAssistance with medical expenses at public healthcare institutions\nFree or highly subsidised access to social support services\nCollapse all sections\nAbout this support\n\nMonthly cash assistance for living expenses\n\nAssistance with medical expenses at public healthcare institutions\n\nFree or highly subsidised access to social support services\n\nLTA assistance rates according to household size:\n\nHousehold Size\n\n\t\n\nCurrent Rates\n\n\t\n\nIncreased Rates\n\n(From April 2025)\n\n1 person\n\n\t\n\n$640\n\n\t\n\n$760\n\n2 persons\n\n\t\n\n$1,080\n\n\t\n\n$1,250\n\n3 persons\n\n\t\n\n$1,510\n\n\t\n\n$1,760\n\n4 persons\n\n\t\n\n$1,930\n\n\t\n\n$2,230\n\nWho is this for?\n\nSingapore Citizens and Permanent Residents\n\nUnable to work because of old age, illness or disability\n\nElderly persons who receive a small monthly payout from sources such as CPF Retirement Sum/CPF Life\n\nElderly persons whose children are low income themselves i.e. monthly household income per capita of $800 and below\n\nHow to apply?\n\nWatch this ComCare Financial Assistance Application Instructions video which provides applicants with information on the requirements of the ComCare application process and applicants' responsibilities while on assistance.\n\nYou can apply at any Social Service Office.\n\nYou'll need to provide:\n\nUpdated bank account passbook(s) / statement(s) of applicant and all household members, showing clearly the latest transaction details of at least 1 month.\n\nOther supporting documents, if relevant:\n\nYour identity card or birth certificate (of applicant and all household members) \n\n(Note: NRIC / FIN of main applicants will not be required for online applications as the login will be via Singpass. If applicants / household members had provided these identification documents in earlier ComCare applications, they will not be required again.)\n\nLatest utility bill(s) (e.g. Singapore Power (SP), private electricity retailers)\n\nLatest Medical Certificate (with duration and fitness for work status)\n\nPay-slips / Employment contract (for employment without CPF contributions)\n\nLatest employment / termination letter (for recent changes in employment status)\n\nInsurance Letter (for lump-sum / regular payouts by private insurer)\n\nAny other supporting documents\n\nWhere can I find help?\n\nComCare Hotline: 1800 222 0000\n\nAirtime charges apply for mobile calls to 1800 service lines. Calls are free of charge only if made from regular land lines in Singapore.\n\nAsk_SSO@msf.gov.sg\n\nVisit your nearest Social Service Office\n\nScheme last updated 23 Sep 2025\nSUPPORT RECOMMENDER\nAnswer a few questions to find schemes and services you may be eligible for.\nCheck now",
+    "source_url": "https://supportgowhere.life.gov.sg/schemes/COMCARE-LTA/comcare-long-term-assistance-lta",
+    "scraped_income_values": [
+      "$760",
+      "$1,080",
+      "$1,760",
+      "800",
+      "$640",
+      "$800",
+      "$1,510",
+      "$2,230",
+      "$1,930",
+      "$1,250"
+    ],
+    "who_is_this_for": "Singapore Citizens and Permanent Residents\n\nUnable to work because of old age, illness or disability\n\nElderly persons who receive a small monthly payout from sources such as CPF Retirement Sum/CPF Life\n\nElderly persons whose children are low income themselves i.e. monthly household income per capita of $800 and below",
+    "how_to_apply": "Watch this ComCare Financial Assistance Application Instructions video which provides applicants with information on the requirements of the ComCare application process and applicants' responsibilities while on assistance.\n\nYou can apply at any Social Service Office.\n\nYou'll need to provide:\n\nUpdated bank account passbook(s) / statement(s) of applicant and all household members, showing clearly the latest transaction details of at least 1 month.\n\nOther supporting documents, if relevant:\n\nYour identity card or birth certificate (of applicant and all household members) \n\n(Note: NRIC / FIN of main applicants will not be required for online applications as the login will be via Singpass. If applicants / household members had provided these identification documents in earlier ComCare applications, they will not be required again.)\n\nLatest utility bill(s) (e.g. Singapore Power (SP), private electricity retailers)\n\nLatest Medical Certificate (with duration and fitness for work status)\n\nPay-slips / Employment contract (for employment without CPF contributions)\n\nLatest employment / termination letter (for recent changes in employment status)\n\nInsurance Letter (for lump-sum / regular payouts by private insurer)\n\nAny other supporting documents"
+  },
+  {
+    "scheme_id": "COMCARE_INTERIM",
+    "title": "ComCare Interim Assistance",
+    "ministry": "MSF",
+    "scheme_type": "financial_assistance",
+    "life_stage": [
+      "working_adult",
+      "family",
+      "senior"
+    ],
+    "urgency": "emergency",
+    "eligibility": {
+      "citizenship": [
+        "SC",
+        "PR"
+      ],
+      "citizenship_note": "If PR, at least one immediate family member must be SC",
+      "housing_type": [
+        "HDB_owner",
+        "HDB_rental",
+        "private"
+      ],
+      "income_ceiling_household": "NA",
+      "income_per_capita_ceiling": 800,
+      "income_soft_threshold": true
+    },
+    "assistance_type": [
+      "cash",
+      "vouchers",
+      "food_rations"
+    ],
+    "duration": "emergency",
+    "max_duration_months": 3,
+    "application_channel": [
+      "SSO_walkin",
+      "SSO_appointment"
+    ],
+    "content": "ComCare Interim Assistance - SupportGoWhere\nComCare Interim Assistance\nShare link\nProvides immediate financial assistance for lower-income individuals or families who require urgent and temporary financial relief.\nSCHEME HIGHLIGHTS\nReceive cash assistance, supermarket vouchers, food rations\nApply at Social Service Offices, Community Centres or Family Service Centres\nCollapse all sections\nAbout this support\n\nCash assistance\n\nSupermarket vouchers\n\nAssistance provided will depend on the household situation\n\nWho is this for?\n\nSingapore Citizen or Permanent Resident (at least one immediate family member in the same households must be a Singapore Citizen)\n\nMonthly household income per capita of $800 and below\n\nHow to apply?\n\nYou may approach the following Community Partners:\n\nSocial Service Offices\n\nCommunity Centre, Community Club, or Grassroots Leader\n\nFamily Service Centre (FSC) (for FSC clients)\n\nTransitional Shelter (TS) (for TS clients)\n\nWhere can I find help?\n\nComCare Hotline: 1800 222 0000\n\nAirtime charges apply for mobile calls to 1800 service lines. Calls are free of charge only if made from regular land lines in Singapore.\n\nAsk_SSO@msf.gov.sg\n\nVisit your nearest Social Service Office\n\nScheme last updated 29 Sep 2025\nSUPPORT RECOMMENDER\nAnswer a few questions to find schemes and services you may be eligible for.\nCheck now",
+    "source_url": "https://supportgowhere.life.gov.sg/schemes/COMCARE-INTERIM-ASSISTANCE/comcare-interim-assistance",
+    "scraped_income_values": [
+      "$800",
+      "800"
+    ],
+    "who_is_this_for": "Singapore Citizen or Permanent Resident (at least one immediate family member in the same households must be a Singapore Citizen)\n\nMonthly household income per capita of $800 and below",
+    "how_to_apply": "You may approach the following Community Partners:\n\nSocial Service Offices\n\nCommunity Centre, Community Club, or Grassroots Leader\n\nFamily Service Centre (FSC) (for FSC clients)\n\nTransitional Shelter (TS) (for TS clients)"
+  },
+  {
+    "scheme_id": "LTC_SUBSIDIES",
+    "title": "Long-Term Care Subsidies",
+    "ministry": "MOH",
+    "scheme_type": "subsidy",
+    "life_stage": [
+      "senior",
+      "disabled"
+    ],
+    "urgency": "regular",
+    "eligibility": {
+      "citizenship": [
+        "SC",
+        "PR"
+      ],
+      "citizenship_note": "Singapore Citizens receive up to 75% subsidy; PRs receive up to 50%",
+      "housing_type": [
+        "HDB_owner",
+        "HDB_rental",
+        "private"
+      ],
+      "income_soft_threshold": true,
+      "means_test_method": "per_capita_household_income"
+    },
+    "assistance_type": [
+      "subsidy"
+    ],
+    "duration": "ongoing",
+    "application_channel": [
+      "hospital",
+      "polyclinic",
+      "AIC"
+    ],
+    "content": "Long-Term Care Subsidies - SupportGoWhere\nLong-Term Care Subsidies\nShare link\nProvides means-tested subsidies for long-term care services by MOH-funded long-term care providers.\nSCHEME HIGHLIGHTS\nFor non-residential long-term care services by MOH-funded providers: Means-tested subsidies of up to 80%\nFor residential long-term care services by MOH-funded providers: Means-tested subsidies of up to 75%\nFrom July 2026, additional subsidies will be provided for Singapore Citizens born in or before 1969\nCollapse all sections\nAbout this support\n\nFor non-residential long-term care services (e.g. Day Care, Community Rehabilitation services, Home Nursing, Home Medical)\n\nMeans-tested subsidies of up to 80%\n\nFrom July 2026, additional 15% subsidies for Singapore Citizens born in and before 1969\n\n \n\n For residential long-term care services (e.g. Nursing Home)\n\nMeans-tested subsidies of up to 75%\n\nFrom July 2026, additional 5% subsidies for Singapore Citizens born in and before 1969\n\nWho is this for?\n\nSingapore Citizen and Permanent Resident\n\nMonthly household income per capita of less than or equal to $3,600* (or property annual value of $21,000 or below for households with no income)\n\nReceiving long-term care services by MOH-funded providers\n\n \n\n* From July 2026, individuals with monthly household income per capita of $3,601 to $4,800 will also qualify for subsidies.\n\nHow to apply?\n\nPersons who require long-term care services can approach their doctor at the hospital, polyclinic, or Agency for Integrated Care (AIC) for assistance in applying for admission to a subsidised long-term care service.\n\nWhere can I find help?\n\nNon-residential long-term care services\n\nResidential long-term care services\n\nAIC Hotline: 1800 650 6060\n\nAirtime charges apply for mobile calls to 1800 service lines. Calls are free of charge only if made from regular land lines in Singapore.\n\nSubmit your enquiry\n\nFind nearest AIC Link\n\nScheme last updated 30 Sep 2025\nSUPPORT RECOMMENDER\nAnswer a few questions to find schemes and services you may be eligible for.\nCheck now",
+    "source_url": "https://supportgowhere.life.gov.sg/schemes/Sucth2ke/long-term-care-subsidies",
+    "who_is_this_for": "Singapore Citizen and Permanent Resident\n\nMonthly household income per capita of less than or equal to $3,600* (or property annual value of $21,000 or below for households with no income)\n\nReceiving long-term care services by MOH-funded providers\n\n \n\n* From July 2026, individuals with monthly household income per capita of $3,601 to $4,800 will also qualify for subsidies.",
+    "how_to_apply": "Persons who require long-term care services can approach their doctor at the hospital, polyclinic, or Agency for Integrated Care (AIC) for assistance in applying for admission to a subsidised long-term care service.",
+    "scraped_income_values": [
+      "$4,800",
+      "$21,000",
+      "$3,601",
+      "3,601",
+      "2026,",
+      "$3,600",
+      "3,600"
+    ]
+  },
+  {
+    "scheme_id": "MAS_MOBILE",
+    "title": "Mobile Access for Seniors (MAS)",
+    "ministry": "IMDA",
+    "scheme_type": "subsidy",
+    "life_stage": [
+      "senior"
+    ],
+    "urgency": "regular",
+    "eligibility": {
+      "citizenship": [
+        "SC"
+      ],
+      "citizenship_note": "Must be Singapore Citizen aged 60 and above",
+      "housing_type": [
+        "HDB_rental"
+      ],
+      "income_soft_threshold": false,
+      "age_minimum": 60,
+      "assistance_scheme_requirement": [
+        "ComCare_LTA",
+        "ComCare_SMTA",
+        "HDB_Public_Rental"
+      ]
+    },
+    "assistance_type": [
+      "subsidy",
+      "in_kind"
+    ],
+    "duration": "ongoing",
+    "application_channel": [
+      "SG_Digital_community_hub"
+    ],
+    "content": "Mobile Access for Seniors (MAS) - SupportGoWhere\nMobile Access for Seniors (MAS)\nShare link\nProvides subsidised smartphone and mobile plans to lower-income seniors who want to go digital but cannot afford them.\nSCHEME HIGHLIGHTS\n2-year mobile plan at $5.10 per month and smartphone from $20.00 (one-time cost)\nFor Singapore Citizens aged 60 and above who are MSF ComCare or HDB PRS beneficiaries\nPick up at least one basic digital skill at any SG Digital community hub to qualify\nCollapse all sections\nAbout this support\n\nEligible seniors may enjoy the following subsidised product and service:\n\n2-year mobile plan at $5.10 per month\n\nSmartphone from $20.00 (one-time cost)\n\nThe subsidised plan will come with:\n\nFree SIM card registration\n\nFree caller ID\n\nUnlimited incoming local calls\n\nContinued mobile data connectivity with no excess data charges\n\nOther value-added services\n\nWho is this for?\n\n60 years old and above (based on birth year)\n\nSingapore Citizen\n\nCurrent beneficiary of any of these government assistance schemes:\n\nMSF\u2019s ComCare Long Term Assistance (LTA)\n\nMSF\u2019s ComCare Short-to-Medium Term Assistance (SMTA)\n\nHDB\u2019s Public Rental Scheme\n\nNot an existing IMDA Home Access beneficiary who has received a smartphone\n\nHow to apply?\n\nFor eligible seniors only:\n\nStep 1: Attend our Seniors Go Digital programme at any SG Digital community hub^ and pick up at least 1 basic skill. Such skills include:\n\nDigital communication\n\nNavigating government digital services\n\nTransacting with e-payments\n\nStep 2: Collect the MAS redemption voucher from our Digital Ambassadors.\n\nStep 3: Redeem the voucher at participating telcos.\n\nVisit the Digital for Life website or call 6377 3800 to find your nearest hub.\n\nOnly 1 registration per senior is required.\n\n^SG Digital community hubs are located at selected Community Clubs/Centres and public libraries. Visit the Digital for Life website or call 6377 3800 to find your nearest hub. As the hubs will be closed on public holidays, please check the Digital for Life website for updates on opening dates and hours.\n\nWhere can I find help?\n\nView more details\n\nIMDA hotline: 6377 3800\n\nSubmit an enquiry\n\nVisit your nearest SG Digital community hub\n\nScheme last updated 19 Feb 2026\nSUPPORT RECOMMENDER\nAnswer a few questions to find schemes and services you may be eligible for.\nCheck now",
+    "source_url": "https://supportgowhere.life.gov.sg/schemes/MOBILE-ACCESS-SENIORS/mobile-access-seniors-mas",
+    "scraped_income_values": [
+      "2",
+      "$5",
+      "$20"
+    ],
+    "who_is_this_for": "60 years old and above (based on birth year)\n\nSingapore Citizen\n\nCurrent beneficiary of any of these government assistance schemes:\n\nMSF\u2019s ComCare Long Term Assistance (LTA)\n\nMSF\u2019s ComCare Short-to-Medium Term Assistance (SMTA)\n\nHDB\u2019s Public Rental Scheme\n\nNot an existing IMDA Home Access beneficiary who has received a smartphone",
+    "how_to_apply": "For eligible seniors only:\n\nStep 1: Attend our Seniors Go Digital programme at any SG Digital community hub^ and pick up at least 1 basic skill. Such skills include:\n\nDigital communication\n\nNavigating government digital services\n\nTransacting with e-payments\n\nStep 2: Collect the MAS redemption voucher from our Digital Ambassadors.\n\nStep 3: Redeem the voucher at participating telcos.\n\nVisit the Digital for Life website or call 6377 3800 to find your nearest hub.\n\nOnly 1 registration per senior is required.\n\n^SG Digital community hubs are located at selected Community Clubs/Centres and public libraries. Visit the Digital for Life website or call 6377 3800 to find your nearest hub. As the hubs will be closed on public holidays, please check the Digital for Life website for updates on opening dates and hours."
+  }
+]
